@@ -1,0 +1,337 @@
+PARTS OF THESIS / DISSERTATION
+Title Page
+● margin specifications of 1.5 inches (top and left); of 1 inch (bottom and right) to
+fit into the official HTU paper should be followed
+● the following data should be included:
+1. full title (centered, all capital letters, bold, font size 12 - Times New
+Roman)
+2. nature of research presented (centered, small case letters after the
+capitalized first letter, font size 12 - Times New Roman, not bold letters)
+3. name of authors (first name, middle initial, surname) all capital letters,
+alphabetically listed, centered, use font size 12-Times New Roman in bold
+letters
+4. Title must not be more than 14 words
+5. Title should start with main variable and not scope (e.g. 2017-2018)
+6. month and year of defense (not bold)
+Approval Sheet
+1. secured from RCE upon approval of final printed copy for hard binding
+2. inserted (paginated as ii) next to title page
+3. reproduction allowed with permission from the RCE
+Abstract
+1. brief statement of the essential content of the study in full text, no bullets or
+enumerations
+2. must be correct, concise, clear, coherent, consistent, and objective
+3. includes setting, objectives, methodology, major findings, and conclusions in one
+paragraph only, recommendations not included
+4. single - spaced, 200-250 words, follows APA format
+5. paginated as iii
+Acknowledgment
+1. titled as ACKNOWLEDGMENT (bold UPPER case, centered, font size 12)
+2. paginated as iv
+3. no more than two pages, double-spaced
+(one tab)
+4. bold letters for special names or words, just emphasized through italicization
+5. written either in the first person (I, We) or third person (the proponent/s, the
+researcher/s, they, them)
+Table of Contents1. includes all major topics and subtopics in each chapter.
+List of Tables (use APA format)
+1. title placed above the table, commonly separated from the body by lines or
+spaces
+2. statistical tables present numerical findings in a compact manner arranged in
+rows and columns
+3. includes sample tables showing detailed information, labeled concisely and
+clearly, and self- explanatory
+4. indicates source of non-original data in the footnote
+List of Figures
+● in separate new page, includes graphs, charts, diagrams, pictographs, maps and
+other illustrations
+● Title is placed below the graph
+List of Appendices
+● in separate page, includes all letters, sample accomplished survey forms, and
+other relevant documents
+CHAPTER 1
+THE PROBLEM AND ITS SETTING
+● Chapter 1 is written in bold, upper case, font size 14 and centered
+● THE PROBLEM AND ITS SETTING is written in bold, upper case, font size 13 and
+centered and hide page number 1.
+Introduction
+● written in narrative form of 3 to 5 pages
+● gives the scope and coverage of the study
+● discusses a problem that needs a solution (if it is applied research); a
+fundamental question that seeks an answer (if it is a pure research)
+● includes background of the study, the identified problem reflecting the GAP,
+argumentation on the need to solve the problem, the summary of the solution,
+and establish the credibility of the writer
+Theoretical/Conceptual Framework● for dissertation, the researcher builds up a theory while in thesis, the researcher
+proves a theory, usually a conceptual one
+● Theoretical Framework is accompanied by a research paradigm
+Research Paradigm - Notes: IPO
+● operational and schematic framework illustrating interrelationship among the
+variables in the research like cause, process, and effect
+● research title described in a diagram or figure form, in a new page
+● is a "worldview" or a whole framework of beliefs, values and methods within
+which research takes place or how the research should be conducted and the role
+of the researcher
+Statement of the Problem - Notes: WWWH(What, Why,
+When, How)
+● presented as a major problem and further dissected into sub-problems which are
+all researchable units addressed one at a time
+● written in interrogative sentences
+Hypothesis(es)
+● The proposition stated in the study will determine whether the hypothesis will be
+stated in the null or alternative form.
+● Qualitative study may not have any hypothesis
+● Hypothesis is derived from theory and proven from
+Significance of the Study
+● states the what, where, when, and who will benefit from the study
+Scope and Delimitations
+● aligns with and focuses on the desired and expected perspectives
+● defines the delimitations, boundaries or constraints and the level and depth of
+analysis of the study to be undertaken
+● states specific topic / areas to be included or not to be included, the population
+or sample units involved, specified timeframe and other variables deemed
+necessary in the conduct of the study
+● describes the scope (answers what, when, where, who and how, and other
+variables / factors, even that which is not related to the study)
+● identifies the delimitation (e.g. if the researcher needs 200 respondents but only
+180 are available)Definition of Terms - Notes: alphabetically sorted
+● refers to the operational definitions of terms in the context of how they are being
+used in the research study: identify, distinguish, compare, differentiate, interpret,
+label, reword, or simply make clarifications
+● terms are arranged alphabetically; consistency and parallel construction are
+employed in defining the terms
+● accurately acknowledges and states secondary sources like dictionaries,
+encyclopedia, internet and other published materials if definition is copied there
+● there are two types of terms: Conceptual definition and Operation definition.
+CHAPTER 2
+REVIEW OF RELATED LITERATURE AND STUDIES
+● only the gist of the article is used; wordiness or verbosity should be avoided
+● cited literature should be paraphrased; copying verbatim from the source is not
+allowed
+● a thematic approach can be used using key words in the Title and Statement of
+the Problem as major topics of the Review and organized according to a
+storyboard
+● foreign literature should not be distinguished from local literature; and research
+should not be categorized differently from studies.
+● a maximum of 20% of the well- selected reviews of literature should be included
+● literature citations must be dated within the last 5 years
+● rules on proper citation of authors in a manuscript/internet source should be
+observed
+● all sources mentioned in the study should be included in the reference
+● a synthesis or a concluding statement should sum up the review
+● Follow the APA citation style
+CHAPTER 3
+RESEARCH METHODOLOGY
+● followed by: RESEARCH METHODOLOGY (font size 13, centered, uppercase) and
+hide page number
+● All subheadings must be written in bold, font size 12, lower case and left blocked:
+● explains how the design was used in the study
+● states the research method used for each problem
+● must be written in bold, upper case, font size 14 and centered● Presented in future tense (as proposal) and past tense (as final)
+Research Design
+● Described concisely and clearly to allow methods to be repeated and validated.
+● Use of only perception-based studies is discouraged
+● For Quantitative Research, standard and well-known techniques, statistical
+treatment and equipment need not be described and defined but must be
+properly referenced and documented
+● If self-structured questionnaire is utilized, indices of its reliability and validity
+should be indicated in the results and discussion
+● For Qualitative Research, standard and well-known techniques, statistical
+treatment and equipment need not be described and defined but must be
+properly referenced and documented.
+Research Locale
+● Includes description of the locale (not necessarily identifying exact location or
+identity, scenario or current situation) that will establish the condition of the
+chosen population
+Population and Sampling
+● Describes the basic qualifying characteristics (number, identity) of the sample
+population chosen for study
+● Identifies the population sampling technique and describes in detail how the
+sampling was done
+● In qualitative research, the purposive sampling, a non-probability sampling
+technique, utilizes selected participants on the basis of their knowledge,
+relationships and expertise regarding the research subject
+Research Instrumentation - Notes: Charts not included,
+but explained why used.
+● If experimental or quasi-experimental design is used, this part should discuss the
+variables of the study - the control and the experimental group and how they are
+going to be treated in the study
+● Materials and equipment should also be exactly declared as to amount, quantity
+and quality
+● Parameters (e.g. pre and post-tests, treatments / medicines / chemicals to be
+introduced to the subject, etc.) with which the variables are to be
+tested/subjected must be discussed fully in this section● If descriptive in nature, survey instruments used should be described part by part
+explaining fully how it was made; or, if adapted or adopted from an original
+version, referencing must be done
+● Validation, if instruments are not standardized, must be included.
+Data Gathering Procedures - Notes: Figure First
+● Accurate data gathering procedures should be documented especially when the
+study is experimental to allow a reliable repetition of the procedures done
+(phase-by-phase and step-by-step detailing of methods applied will be most
+helpful for future researchers)
+● As much as possible, the time frame with which the study y was conducted
+should be reflected in this part of the paper core
+● In qualitative research, the following tools may be used: in-depth interviews,
+observation, survey history or life stories, discussion group, case study and
+focused group with a semi-structured questionnaire as interview guide aimed at
+attaining the research objectives. Other questions maybe added during the
+interview but the researcher should have the skills to keep conversations flow
+smoothly and pleasantly during personal interviews and that notes be kept to
+help in the analysis of the gathered data
+Statistical Treatment - Notes: ask adviser
+● statistical tools to be used for each problem are enumerated and discussed
+● statistics should be indicators derived from a sample of the population
+● Content analysis makes data gathered from personal interview to be and
+simplified, categorized in themes or sub-themes to be measured using
+quantitative techniques
+● the present tense is used for Chapter 1 to 3 in the proposal; the past tense in the
+final report or paper (except in stating the conclusion)
+● all the sources of the statistical tools used should be included
+Ethical Considerations - Notes: Guidelines and policies
+of the office.
+● Intellectual honesty means having to give that which is due to whom
+● Source of information should be acknowledged through proper citation qua co
+Respondents/ participants of the research sign a Consent and Briefing letter or a
+Debriefing and Withdrawal letter to signify free and voluntary participation
+● Observe requirements of the Intellectual Property Office of the Philippines on
+matters of Patent/Inventions, etc.CHAPTER 4
+PRESENTATION, ANALYSIS AND INTERPRETATION OF
+DATA
+● results and findings must be discussed and interpreted exhaustively in the
+sequence/order presented in the statement of the problem.
+● written in a textual form but does not repeat writing the problem statement in
+question form
+● data gathered and results of analysis are presented in tabular form, with table
+titles left- justified and placed below the figure in journal style.
+● graphs should be culled from the findings in the tables (optional).
+● results are interpreted in accordance with one's knowledge and insights and the
+literature reviewed.
+● the data are described and implications and attributions are stated
+● findings should be interpreted using current trends and developments and from
+previous research findings and other materials presented in the review of related
+literature
+● acceptance or rejection of the null hypothesis must be discussed following the
+results of the statistical analysis by major topic and sub-topics
+Tables and Figures
+● Use horizontal rules /lines and limit vertical ones When discussing tables, tell the
+readers what to look for but do not go into the details of whatever is already in
+the table. Rather, focus on the highlights of the data e.g. lowest El value, highest
+value, average, median, etc.
+● In text, refer to the tables by their numbers
+ex. as shown in Table 1, the responses were ... children with pre-training
+● Use frills and fancy artwork in the table or figure only when needed
+● Place small figures and tables within the text; make complex ones part of
+Appendices
+● Place the figure or table as as near to your discussion as possible, but it should
+not precede your first mention of it
+● Avoid giving too many numbers and figures in your text but let your reader refer to
+the specific table or figure number
+● Number the tables and figures consecutively as they were mentioned in the text
+with Hindu Arabic Numerals (1, 2, 3....)
+● Consider combining tables that repeat data (e.g. demographic profile) 00 Su
+● all lines are horizontal, no text in bold entry but may be in italics for emphasisCHAPTER 5
+SUMMARY, CONCLUSION, AND RECOMMENDATIONS● the past tense should be used for the summary Summary should be in narrative
+form, one to two pages
+● a short introductory paragraph (1-2 paragraphs) should be written detailing the
+research problem; specific problems, hypothesis/es and research method used.
+Summary of Findings
+● It should be about the whole study from introduction to the results.
+● It should present the results or findings using general statement.
+● It must follow the sequence of the problem presented in Chapter 4.
+Conclusion
+● Conclusions are based from the result or findings
+● Conclusions must correspond to each of the result or finding
+● Related conclusions can be fused
+● The present tense is used in stating the conclusions.
+Recommendations
+● Recommendations should be a consequence of the findings and conclusions
+● Ideally, it should be directed at the target groups that were mentioned in the
+significance of the study.
+● Recommendations should be feasible, realistic, practical and specific.
+● The last recommendation should be on areas for further study.
+REFERENCES
+● Pagination: References section begins on a new page.
+● Heading: REFERENCES (centered on the first line below the manuscript page
+header, uppercase letters font 12)
+● All resources, books, periodicals, internet sources, personal interviews
+● All sources cited in the paper must be included in the References section
+References shall be listed alphabetically by author. Encode first line of each entry
+left blocked and succeeding lines (tab) single space
+● Follow APA style for Social Media Citations FormatAPPENDICES
+● Titled APPENDIX A, B, C...... (and so on) with each appendix beginning with a
+new page
+● Title must be written in bold, upper case, font size 12 and centered
+● Specific title of the appendix must be written in standard upper and lower case,
+centered. bold and double spaced from Appendix A main title reference All sheets
+of appendices are paginated consecutively The following materials are
+appropriate as an Appendix:
+a. Original scales/survey instruments adopted;
+b. Survey questionnaires;
+c. Raw data and statistical calculation printouts;
+d. Complete laboratory test results;
+e. Detailed description of materials;
+f. Certifications/correspondence;
+g. Sample of accomplished questionnaires (required);h. Consent forms; and
+i. Other pertinent documents that will validate claims in the study
+CURRICULUM VITAE
+● Curriculum vitae must be the last entry
+● Pictures of proponents in the curriculum vitae must be 2x2 inches in size,
+colored, in plain and not busy background with photos presenting corporate or
+formal attire
+● Must present basic profile (including active email address), educational
+background, achievements and seminars attended for the last three years
+● Certifying statement at the end of the last page about the authenticity and
+correctness of the information provided
+● Signature must also be appended
+//edg.rce
+References natin(bago mawala sa PC):
+https://www.researchgate.net/profile/Emanuela-Genovese-2/publication/373854447_Ap
+plication_of_Geomatics_Techniques_for_Cultural_Heritage_Mapping_and_Creation_of_a
+n_Unsafe_Buildings'_Cadastre/links/6506b5e00142892697238fad/Application-of-Geom
+atics-Techniques-for-Cultural-Heritage-Mapping-and-Creation-of-an-Unsafe-Buildings-Ca
+dastre.pdf
+https://iacudit.org/journal/volumes/v9/v9_40-51.pdf
+https://www.sciencedirect.com/science/article/pii/S1877050924011906
+https://baes.uc.pt/handle/10316/90812
+https://www.researchgate.net/publication/396436472_Technological_Innovation_in_Cult
+ural_Organizations_A_Review_and_Conceptual_Mapping_Framework
+https://www.researchgate.net/publication/383186137_Understanding_the_Digital_Fronti
+er_Examining_Privacy_and_Data_Security_in_Desktop_Web_Browsershttps://www.researchgate.net/publication/395947771_DIGITAL_PRESERVATION_TECHN
+OLOGIES_FOR_CULTURAL_HERITAGE_AND_HISTORICAL_DOCUMENTS
+https://www.researchgate.net/publication/387357627_Mapping_digital_cultural_heritag
+e_museums_in_Poland
+https://www.researchgate.net/publication/361604706_Identification_and_Safeguarding_
+of_Intangible_Cultural_Heritage_ICH_of_Tabaco_City_Philippines_through_Cultural_Map
+ping
+Mga babaguhin:
+FLOWCHART
+- START(oblong)
+- Systwm validation (logout confirmation)
+DIAMOND
+- Decision to pint
+(Check shape of input)
+- Input cannot transfer to another input
+- I continuous ang flowchart to fit para di masikip
+ERD
+- bakit bumalik ang form fields sa sarili niya
+- Tags dapat related sa form fields
+IPO
+PROCESS
+- isama ang maintenance and other fields sa
+- deployment- Security
+- And others
+- Combine manual to automation(that is the design)
+- Ex. Identify cultural heritage
+- Process: manual validation, asking wuestions(di na ilagay, ang ilalagay getting
+pictures checking(combine manual to automation))
+How will i achieve the design (process)
+Same goes with the input
+DEFINITION
+AUTHERNTIC CULTURAL DATA
+(What is the input)
+- look for a closer one word that can ...data?
+SOP
+- 3.
+Yung diagrams
+Rules in figures
+Mobiles app
